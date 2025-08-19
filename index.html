@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Player Music</title>
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body>
+    <div class="player">
+        <div class="logo">
+            <i class="bx bx-music"></i>
+        </div>
+        <span id="musicName"></span>
+
+        <audio src="" id="player"></audio>
+        <div class="controls">
+            <button id="prevButton">
+                <i class="bx bx-skip-previous"></i>
+            </button>
+            <button id="playPauseButton">
+                <i class="bx bx-caret-right"></i>
+            </button>
+            <button id="nexButton">
+                <i class="bx bx-skip-next"></i>
+            </button>
+        </div>
+        <div class="footer">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <div class="time">
+                <span id="currentTime">0:00</span>
+                <span id="currentTime">0:00</span>
+            </div>
+        </div>
+    </div>
+    <script src="./src/script/script.js"></script>
+</body>
+</html>
